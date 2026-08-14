@@ -9,18 +9,18 @@
 - 本仓库定位为GESP考试真题与解析的权威资料库，支持考生高效查找、复习与自测。
 - 分类方式：
   - 按编程语言（C++、Python、Scratch）
-  - 按考试年份（2023、2024、2025等）
+  - 按考试年份（2023、2024、2025、2026等）
   - 按认证等级（各语言分级）
 - 内容包括：
   - 历年真题PDF（按语言/年份/等级归档）
-  - 详细解析（含思路、代码实现、易错点等）
+  - 部分真题详细解析（含思路、代码实现、易错点等）
   - 持续更新，覆盖最新考试内容
 
 ---
 
 ## 项目结构
 
-2025 年 08 月最新
+2026 年 06 月最新
 
 - `历年真题库【按编程语言】/`  
   - [C++ /](https://github.com/jonaslgtm/CCF-GESP-ExamQuestions/tree/main/%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E5%BA%93%E3%80%90%E6%8C%89%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E3%80%91/C%2B%2B)
@@ -31,6 +31,7 @@
   - [2023年 /](https://github.com/jonaslgtm/CCF-GESP-ExamQuestions/tree/main/%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E5%BA%93%E3%80%90%E6%8C%89%E8%80%83%E8%AF%95%E5%B9%B4%E4%BB%BD%E3%80%91/2023%E5%B9%B4)  
   - [2024年 /](https://github.com/jonaslgtm/CCF-GESP-ExamQuestions/tree/main/%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E5%BA%93%E3%80%90%E6%8C%89%E8%80%83%E8%AF%95%E5%B9%B4%E4%BB%BD%E3%80%91/2024%E5%B9%B4)
   - [2025年/](https://github.com/jonaslgtm/CCF-GESP-ExamQuestions/tree/main/%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E5%BA%93%E3%80%90%E6%8C%89%E8%80%83%E8%AF%95%E5%B9%B4%E4%BB%BD%E3%80%91/2025%E5%B9%B4)  
+  - [2026年/](<./历年真题库【按考试年份】/2026年>)  
   按考试年份分类，便于按时间线查找真题。
 - `历年真题库【按认证等级】/`  
   - [C++ 1级](https://github.com/jonaslgtm/CCF-GESP-ExamQuestions/tree/main/%E5%8E%86%E5%B9%B4%E7%9C%9F%E9%A2%98%E5%BA%93%E3%80%90%E6%8C%89%E8%AE%A4%E8%AF%81%E7%AD%89%E7%BA%A7%E3%80%91/C%2B%2B/1%E7%BA%A7)
@@ -59,7 +60,7 @@
     - C++ 试卷解析/  
     - Python 试卷解析/  
     - 图形化 试卷解析/  
-  收录各科目各级别的详细真题解析。
+  目前收录官网发布的2023年PDF版详细解析；2024年起官方主要通过“CCFGESP”视频号直播解析，官网未提供同类PDF附件。
 
 ---
 
